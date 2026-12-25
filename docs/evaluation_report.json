@@ -1,0 +1,99 @@
+{
+  "model": "YOLOv8n-ONNX-CPU (yolov8n.onnx)",
+  "hardware_mode": "CPUExecutionProvider (ONNX Runtime)",
+  "controlled_benchmark_detection": {
+    "clip": "motorcycle_pedestrian_nearmiss.mp4 (45 frames, 90 expected actor instances)",
+    "true_positives": 82,
+    "false_positives": 18,
+    "false_negatives": 8,
+    "precision": 0.82,
+    "recall": 0.9111,
+    "note": "Measured on controlled composite video; not claimed as general Indian road mAP."
+  },
+  "scenario_benchmarks": [
+    {
+      "video": "motorcycle_pedestrian_nearmiss.mp4",
+      "frames_evaluated": 60,
+      "mean_latency_ms": 30.31,
+      "p95_latency_ms": 42.79,
+      "effective_cpu_fps": 32.99,
+      "avg_active_tracks_per_frame": 2.45,
+      "unique_track_ids": 3,
+      "class_counts": {
+        "motorcycle": 52,
+        "person": 80
+      },
+      "peak_risk_score": 100.0,
+      "near_misses_detected": 3,
+      "expected_behavior": "HIGH/CRITICAL + near-miss"
+    },
+    {
+      "video": "two_wheeler_cut_in.mp4",
+      "frames_evaluated": 60,
+      "mean_latency_ms": 20.52,
+      "p95_latency_ms": 29.62,
+      "effective_cpu_fps": 48.73,
+      "avg_active_tracks_per_frame": 2.28,
+      "unique_track_ids": 3,
+      "class_counts": {
+        "motorcycle": 60,
+        "car": 39,
+        "person": 20,
+        "truck": 1
+      },
+      "peak_risk_score": 94.3,
+      "near_misses_detected": 3,
+      "expected_behavior": "HIGH/CRITICAL + near-miss"
+    },
+    {
+      "video": "safe_parallel_traffic.mp4",
+      "frames_evaluated": 60,
+      "mean_latency_ms": 19.32,
+      "p95_latency_ms": 22.82,
+      "effective_cpu_fps": 51.75,
+      "avg_active_tracks_per_frame": 2.0,
+      "unique_track_ids": 2,
+      "class_counts": {
+        "motorcycle": 60,
+        "car": 60
+      },
+      "peak_risk_score": 5.0,
+      "near_misses_detected": 0,
+      "expected_behavior": "LOW (0 near-misses)"
+    }
+  ],
+  "real_public_footage_benchmarks": [
+    {
+      "video": "person_bicycle_car.mp4",
+      "frames_evaluated": 35,
+      "mean_latency_ms": 18.49,
+      "p95_latency_ms": 23.4,
+      "effective_cpu_fps": 54.07,
+      "avg_active_tracks_per_frame": 0.57,
+      "unique_track_ids": 1,
+      "class_counts": {
+        "person": 20
+      },
+      "peak_risk_score": 0.0,
+      "near_misses_detected": 0,
+      "expected_behavior": "Real footage latency & tracking"
+    },
+    {
+      "video": "vtest.avi",
+      "frames_evaluated": 35,
+      "mean_latency_ms": 21.98,
+      "p95_latency_ms": 31.87,
+      "effective_cpu_fps": 45.5,
+      "avg_active_tracks_per_frame": 6.0,
+      "unique_track_ids": 7,
+      "class_counts": {
+        "person": 131,
+        "truck": 35,
+        "car": 35
+      },
+      "peak_risk_score": 94.3,
+      "near_misses_detected": 6,
+      "expected_behavior": "Real pedestrian footage"
+    }
+  ]
+}
