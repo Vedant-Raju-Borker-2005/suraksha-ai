@@ -2,7 +2,6 @@
   <img src="docs/logo.png" alt="Suraksha AI Logo" width="88" height="88" />
   <h1>SURAKSHA AI</h1>
 </div>
----
 
 # SURAKSHA AI --- AI-Powered Predictive Road Safety & Collision Prevention Platform
 
