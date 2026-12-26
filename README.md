@@ -115,6 +115,7 @@ what-if simulator for comparing modelled interventions.
                                                   not enabled by default in
                                                   the documented
                                                   configuration.
+                                                  
   --------------------------------------------------------------------------
 
 
@@ -200,6 +201,7 @@ what-if simulator for comparing modelled interventions.
                                       for an external LED/buzzer.
                                       Dedicated ESP32 hardware is not
                                       required for the software PoC.
+                                      
   -----------------------------------------------------------------------
 
 ## 4. Setup and Run
@@ -357,6 +359,7 @@ frontend. The documented live webcam endpoint is `/api/video/ws/live`.
                                       review deployment settings and
                                       applicable privacy obligations
                                       before using real CCTV footage.
+                                      
   -----------------------------------------------------------------------
 
 ### Software and hardware components
@@ -384,10 +387,11 @@ frontend. The documented live webcam endpoint is `/api/video/ws/live`.
                   webhook bridge                        
                   is demonstrated                       
 
-  **Software PoC  Uses an existing                  ---
-  total**         computer and                          
+  Software PoC    Uses an existing                  ---
+  total           computer and                          
                   sample                                
-                  footage/webcam                        
+                  footage/webcam      
+                  
   -------------------------------------------------------
 
 ## 6. Results
@@ -406,9 +410,10 @@ measurements, not independently certified road-deployment results.
                     simulator and API tests                documented run    
                                                            (4.99 seconds)    
 
-  Frontend          `cd frontend && npm run build`         **0               **PASS**
+  Frontend          `cd frontend && npm run build`         0                 **PASS**
   production build  (`tsc -b && vite build`)               TypeScript/Vite   
-                                                           errors**          
+                                                           errors  
+                                                           
   --------------------------------------------------------------------------------------------
 
 ### Detection benchmark
@@ -449,6 +454,7 @@ measurements, not independently certified road-deployment results.
   `vtest.avi`                            Public              35  21.98 ms  31.87 ms       45.50 94.3                     6
                                          footage                                                (CRITICAL)   
                                          (OpenCV)                                                            
+
   ------------------------------------------------------------------------------------------------------------------------
 
 ### Observed results and limitations
@@ -533,6 +539,7 @@ measurements, not independently certified road-deployment results.
                                                   package the PoC and
                                                   coordinate demo
                                                   readiness.
+                                                  
   -----------------------------------------------------------------------
 
 ### Shared responsibilities
