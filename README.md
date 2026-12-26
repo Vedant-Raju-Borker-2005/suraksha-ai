@@ -115,14 +115,6 @@ what-if simulator for comparing modelled interventions.
                                                   not enabled by default in
                                                   the documented
                                                   configuration.
-
-  ESP32 alert bridge      **Optional              HTTP webhook bridge for an
-                          integration**           external LED/buzzer
-                                                  device; requires
-                                                  compatible hardware and
-                                                  configuration and is not
-                                                  required for the software
-                                                  demo.
   --------------------------------------------------------------------------
 
 
